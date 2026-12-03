@@ -1,1 +1,28 @@
 /__pycache__/*
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Local logs and databases
+logs/
+*.db
+*.sqlite
+*.sqlite3
+comments_data/
+
+# Google OAuth credentials and tokens
+token*.pickle
+token*.json
+client_secret*.json
+credentials*.json
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+
+# Local environment files
+.env
+.env.*
+!.env.example
